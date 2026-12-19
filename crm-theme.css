@@ -1,0 +1,3 @@
+:root{--bg:#f2efe9;--side:#111;--card:#fff;--card2:#ebe7df;--line:rgba(17,17,17,.12);--tx:#111;--tx2:#2b2b2b;--mut:#6a6660;--acc:#c8102e;--acc2:#a00d25;--accTx:#fff;--in:#fff;--scheme:light}
+.side #nav a{color:#ccc}.side #nav a:hover{background:rgba(255,255,255,.06)}.side #nav a.on{background:rgba(255,255,255,.1);color:#fff}.side .logo{border-color:rgba(255,255,255,.12)}.side .logo b{color:#fff;letter-spacing:.1em}.side .logo small{color:#ff8a98}.side-f>*{color:#ccc;border-color:rgba(255,255,255,.14)}
+.card,.kpi,.panel,.slot,.col{border-radius:4px}

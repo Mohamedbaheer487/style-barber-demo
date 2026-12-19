@@ -1,0 +1,57 @@
+/* STYLE - editorial monochrome with barber red */
+:root{--scheme:light;--bg:#f2efe9;--bg2:#e8e4dc;--card:#fbfaf7;--line:rgba(17,17,17,.12);--line2:rgba(17,17,17,.3);--tx:#111;--tx2:#2b2b2b;--mut:#6a6660;--acc:#c8102e;--acc2:#c8102e;--accTx:#fff;--btn:#111;--in:#fff;--glow:rgba(200,16,46,.06);--disp:'Oswald',sans-serif;--dispAr:'Noto Kufi Arabic',var(--ar);--dispW:800;--r:2px;--rb:0}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] .sv-txt h3{text-transform:uppercase;letter-spacing:.01em;font-weight:700;line-height:1}
+.btn.pri{background:#111;color:#fff}
+.btn.pri:hover{background:var(--acc);filter:none}
+.btn.ghost{border-color:#111}
+em{color:var(--acc)}
+.hero.cine em{color:#ff5a6e}
+.brand b{font-family:var(--dispAr);font-weight:900;letter-spacing:.04em}
+html[lang=en] .brand b{font-family:var(--disp);letter-spacing:.2em;font-size:22px}
+.top:not(.solid) .nav,.top:not(.solid) .brand b{color:#fff}
+.top:not(.solid) .brand small{color:#ffb3bd}
+.top:not(.solid) .lang{color:#fff;border-color:rgba(255,255,255,.5)}
+.top:not(.solid) .btn.pri{background:#fff;color:#111}
+.hero.cine .btn.pri{background:var(--acc)}
+.hero.cine .stats b{color:#fff;font-family:var(--disp)}
+.marquee{background:#111;border:0}
+.mq div{color:#fff;font-family:var(--disp);font-size:20px;letter-spacing:.18em}
+.mq i{color:var(--acc)}
+.marquee:after{content:"";display:block;height:8px;background:repeating-linear-gradient(-45deg,#c8102e 0 10px,#fff 10px 20px,#1d3f8f 20px 30px,#fff 30px 40px)}
+.reel,.sv-vid,.vf,.wall figure,.why-c,.rv,.vcard,.sv-panel,.book,.done,.map{border-radius:0}
+.sv-panel{background:#fff;border:2px solid #111}
+.cat button.on{background:#111;color:#fff;border-color:#111}
+.cat button{border-radius:0}
+.sv-txt li{border-radius:0}
+.why-c{background:#fff;border:2px solid #111}
+.why-c .n{font-family:var(--disp);font-size:28px}
+.stars{color:#111}
+.chip{border-radius:0}.chip.on{background:#111;border-color:#111;color:#fff}
+.tick{background:var(--acc)}
+input,select,textarea{border-radius:0}
+.foot{background:#111;color:#eee}.foot .soc{color:#ccc}.foot .call{color:#fff}.foot .brand small{color:#ff8a98}.demo{color:#999}
+/* live slots */
+.sl-grid-w{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:start}
+.sl-ctl{background:#fff;border:2px solid #111;padding:22px;display:grid;gap:14px}
+.sl-now{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ch{display:flex;gap:10px;align-items:center;padding:10px;border:1px solid var(--line)}
+.ch i{width:12px;height:12px;border-radius:50%;background:#1aa35a;box-shadow:0 0 0 4px rgba(26,163,90,.15)}
+.ch.busy i{background:var(--acc);box-shadow:0 0 0 4px rgba(200,16,46,.15);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.4}}
+.ch b{display:block;font-size:14px}.ch small{color:var(--mut);font-size:12px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid #111}
+.seg button{padding:10px;font-weight:600;font-size:14px}
+.seg button.on{background:#111;color:#fff}
+.sl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.sl{display:grid;gap:2px;padding:12px 8px;border:1px solid #111;background:#fff;text-align:center;transition:.15s}
+.sl b{font:700 18px var(--disp);letter-spacing:.04em}
+.sl small{font-size:11px;color:#1aa35a;text-transform:uppercase;letter-spacing:.08em}
+.sl:hover:not(.x){background:#111;color:#fff}
+.sl.on{background:var(--acc);border-color:var(--acc);color:#fff}.sl.on small{color:#fff}
+.sl.x{opacity:.35;background:repeating-linear-gradient(-45deg,transparent 0 6px,rgba(0,0,0,.06) 6px 12px);cursor:not-allowed}
+.sl.x small{color:var(--mut)}
+.sl-off{grid-column:1/-1;padding:40px;text-align:center;border:2px dashed #111;font-weight:700}
+.sl-ok{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#1aa35a}
+@media (max-width:900px){.sl-grid-w{grid-template-columns:1fr}}
+@media (max-width:600px){.sl-grid{grid-template-columns:repeat(3,1fr)}.sl{padding:10px 4px}.sl b{font-size:16px}.top:not(.solid) .btn.pri{display:none}}
+.feat input,.feat select,.feat label{min-width:0}
